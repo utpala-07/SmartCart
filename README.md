@@ -22,7 +22,7 @@ The project aims to group customers with similar characteristics, helping busine
 - Feature Scaling
 - Principal Component Analysis (PCA)
 - Agglomerative Clustering
-- Cluster Evaluation
+- Characterization of Clusters
 
 ## Results
 The model successfully grouped customers into 4 different segments based on their purchasing behavior and demographic features. The clusters were visualized using PCA for easier interpretation.
